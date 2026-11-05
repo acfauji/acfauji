@@ -23,16 +23,15 @@ I'm a security researcher focused on **OSINT**, **defensive tooling**, and **AI 
 - 🌐 **Bilingual** — English & Bahasa Indonesia
 - 📍 Based in Indonesia · Open to remote opportunities
 
----
+<div align="center">
 
-## 🔧 Tech Stack
+![Profile Stats](https://github-readme-stats.vercel.app/api?username=acfauji&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=c9d1d9&count_private=false)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Streak](https://streak-stats.demolab.com/?user=acfauji&theme=dark&hide_border=true&background=0d1117&dates=d4af37&ring=b58900&fire=a84a00&currStreakNum=a4552c&currStreakLabel=d4af37&sideNums=c9d1d9&sideLabels=a84a00)
+
+![Profile Views](https://komarev.com/ghpvc/?username=acfauji&label=Profile%20views&color=d4af37&style=flat-square)
+
+</div>
 
 ---
 
@@ -47,14 +46,20 @@ I'm a security researcher focused on **OSINT**, **defensive tooling**, and **AI 
 
 ---
 
-## 📊 GitHub Stats
+## 🔧 Tech Stack
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=acfauji&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=c9d1d9)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=acfauji&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9)
+---
 
-</div>
+## 📊 Recent Activity
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.cyclic.app/graph?username=acfauji&bg_color=0d1117&color=d4af37&line=c9d1d9&point=b58900&area=true&hide_border=true)](https://github.com/acfauji)
 
 ---
 
@@ -70,4 +75,4 @@ I'm a security researcher focused on **OSINT**, **defensive tooling**, and **AI 
 <sub>Built with purpose. Secured with care. 🛡️</sub>
 </div>
 EOF
-echo "README.md created"
+echo "README.md updated"
