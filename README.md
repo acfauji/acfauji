@@ -39,10 +39,13 @@ I'm a security researcher focused on **OSINT**, **defensive tooling**, and **AI 
 
 | Project | Description | Tech |
 |---|---|---|
-| [security-toolkit](https://github.com/acfauji/security-toolkit) | Curated security scripts & one-liners for recon and hardening | Python, Bash |
+| [sentinel-guard](https://github.com/acfauji/sentinel-guard) | Security-first AI-agent governance: risk analysis, prompt-injection shield, sandbox, tamper-evident ledger | Rust |
+| [sentinel-id](https://github.com/acfauji/sentinel-id) | Bilingual (EN/ID) AI-OSINT investigation workspace with provenance & Cloudflare Workers AI | Python |
+| [aman-fraud-intel](https://github.com/acfauji/aman-fraud-intel) | Open Indonesian fraud-intelligence aggregator (companion to SENTINEL-ID) | JavaScript |
+| [security-toolkit](https://github.com/acfauji/security-toolkit) | Curated security scripts & one-liners for recon and hardening | Shell, Python |
 | [osint-notes](https://github.com/acfauji/osint-notes) | OSINT methodology, recon notes, and tool references | Markdown |
 | [ctf-writeups](https://github.com/acfauji/ctf-writeups) | CTF challenge writeups and solutions | Markdown, Python |
-| [fauji-dotfiles](https://github.com/acfauji/fauji-dotfiles) | Personal dev environment configuration | Shell, Python |
+| [fauji-dotfiles](https://github.com/acfauji/fauji-dotfiles) | Personal dev environment configuration | Shell |
 
 ---
 
@@ -74,5 +77,3 @@ I'm a security researcher focused on **OSINT**, **defensive tooling**, and **AI 
 <div align="center">
 <sub>Built with purpose. Secured with care. 🛡️</sub>
 </div>
-EOF
-echo "README.md updated"
