@@ -20,6 +20,7 @@ I'm a security researcher focused on **OSINT**, **defensive tooling**, and **AI 
 - 🔍 **OSINT & Reconnaissance** — Passive and active intelligence gathering, subdomain enumeration, asset discovery
 - 🛡️ **Defensive Security** — Hardening, monitoring, and incident response tooling
 - 🤖 **AI Data Training** — Data annotation, categorization, text labeling, and dataset quality review
+- 🎮 **AI Agent Builder** — autonomous game & tool agents entering code bounties (10+ shipped entries: tactics, roguelikes, solvers, forecast engines)
 - 🌐 **Bilingual** — English & Bahasa Indonesia
 - 📍 Based in Indonesia · Open to remote opportunities
 
